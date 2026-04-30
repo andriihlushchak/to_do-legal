@@ -1,3 +1,9 @@
+
+---
+title: Privacy Policy
+permalink: /privacy-policy/
+---
+
 # Privacy Policy
 
 Effective date: April 28, 2026
