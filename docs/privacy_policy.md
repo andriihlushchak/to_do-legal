@@ -8,11 +8,11 @@ permalink: /privacy-policy/
 
 Effective date: April 28, 2026
 
-This Privacy Policy explains how the to_do app handles your information.
+This Privacy Policy explains how the Weektor app handles your information.
 
 ## Overview
 
-to_do is a simple weekly task planning app. The app is designed to keep your tasks on your device and does not require an account.
+Weektor is a simple weekly task planning app. The app is designed to keep your tasks on your device and does not require an account.
 
 ## Information We Collect
 
