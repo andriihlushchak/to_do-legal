@@ -6,7 +6,7 @@ permalink: /privacy-policy/
 
 # Privacy Policy
 
-Effective date: April 28, 2026
+Effective date: June 3, 2026
 
 This Privacy Policy explains how the Weektor app handles your information.
 
